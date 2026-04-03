@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Entertainment</title>
+  <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+  <!-- common css -->
+  <link rel="stylesheet" href="https://d17q90nwq402rh.cloudfront.net/template_image/9b1eacd09d4b4b386e5bedc5fb98641ee818032c/original/1763602179-20ebf7f1d8559a3a.css?1763602179">
+  <!-- skeleton css(different from other pages) -->
+  <link rel="stylesheet" href="https://d17q90nwq402rh.cloudfront.net/template_image/3f719992195732140c0c90556678ab008ab3f822/original/1762238321-d63b039f3a41633d.css?1762238321">
+  {{template_css}}
+  {{bigmarker_helper_js}}
+</head>
+<body data-series-id="{{webinar_id}}">
+<div class="bigmarker-film-loading js-loading" style="display: none;">
+</div>
+<div class="bigmarker-entertainment-header bigmarker-centers">
+  <div class="bigmarker-entertainment-header-box">
+    <div class="bigmarker-entertainment-tabs">
+      <div data-cate="all" class="text-trim-adjust bigmarker-entertainment-tab-item onactive">ALL</div>
+      <div data-cate='movies' class="text-trim-adjust bigmarker-entertainment-tab-item">MOVIES</div>
+      <div data-cate='tv-series' class="text-trim-adjust bigmarker-entertainment-tab-item">TV SERIES</div>
+      <div data-cate='favorites' class="text-trim-adjust bigmarker-entertainment-tab-item">FAVORITES</div>
+    </div>
+    <div class="bigmarker-entertainment-header-right">
+      <div class="bigmarker-entertainment-search">
+        <button class="bigmarker-entertainment-search-button">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="19" viewBox="0 0 18 19" fill="none">
+            <path d="M14.6132 15.6154L9.91672 10.9189C9.54172 11.2384 9.11047 11.4857 8.62297 11.6607C8.13547 11.8357 7.64547 11.9232 7.15297 11.9232C5.95197 11.9232 4.93547 11.5074 4.10347 10.6759C3.27147 9.84441 2.85547 8.82816 2.85547 7.62716C2.85547 6.42616 3.27097 5.40941 4.10197 4.57691C4.93297 3.74441 5.94897 3.32766 7.14997 3.32666C8.35097 3.32566 9.36797 3.74166 10.201 4.57466C11.034 5.40766 11.4505 6.42441 11.4505 7.62491C11.4505 8.14591 11.3582 8.65016 11.1737 9.13766C10.9892 9.62516 10.7467 10.0422 10.4462 10.3887L15.1427 15.0844L14.6132 15.6154ZM7.15372 11.1724C8.14872 11.1724 8.98872 10.8299 9.67372 10.1449C10.3587 9.45991 10.7012 8.61966 10.7012 7.62416C10.7012 6.62866 10.3587 5.78866 9.67372 5.10416C8.98872 4.41966 8.14872 4.07716 7.15372 4.07666C6.15872 4.07616 5.31847 4.41866 4.63297 5.10416C3.94747 5.78966 3.60497 6.62966 3.60547 7.62416C3.60597 8.61866 3.94847 9.45866 4.63297 10.1442C5.31747 10.8297 6.15747 11.1722 7.15297 11.1717" fill="white"/>
+          </svg>
+        </button>
+        <input class="bigmarker-entertainment-search-input text-trim-adjust" type="text" placeholder="Search"/>
+      </div>
+      <button class="bigmarker-entertainment-filter-switch">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="29" viewBox="0 0 28 29" fill="none">
+          <path d="M5.83398 14.4998V5.1665M22.1673 23.8332V20.3332M5.83398 23.8332V19.1665M22.1673 15.6665V5.1665M14.0007 8.6665V5.1665M14.0007 23.8332V13.3332" stroke="white" stroke-linecap="round"/>
+          <path d="M5.83333 19.1667C7.122 19.1667 8.16667 18.122 8.16667 16.8333C8.16667 15.5447 7.122 14.5 5.83333 14.5C4.54467 14.5 3.5 15.5447 3.5 16.8333C3.5 18.122 4.54467 19.1667 5.83333 19.1667Z" stroke="white" stroke-linecap="round"/>
+          <path d="M13.9993 13.3332C15.288 13.3332 16.3327 12.2885 16.3327 10.9998C16.3327 9.71117 15.288 8.6665 13.9993 8.6665C12.7107 8.6665 11.666 9.71117 11.666 10.9998C11.666 12.2885 12.7107 13.3332 13.9993 13.3332Z" stroke="white" stroke-linecap="round"/>
+          <path d="M22.1673 20.3332C23.456 20.3332 24.5007 19.2885 24.5007 17.9998C24.5007 16.7112 23.456 15.6665 22.1673 15.6665C20.8787 15.6665 19.834 16.7112 19.834 17.9998C19.834 19.2885 20.8787 20.3332 22.1673 20.3332Z" stroke="white" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <div class="bigmarker-entertainment-filter-container">
+    <div class="bigmarker-entertainment-filter bigmarker-centers">
+      <div class="bigmarker-entertainment-filter-box">
+        <div class="bigmarker-entertainment-filter-tabs">
+          <div class="bigmarker-entertainment-filter-item" data-id="genres">
+            <span>Genre<span class="js-filter-value"></span></span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none">
+              <path d="M1 1L5 5L9 1" stroke="white" stroke-linejoin="round"/>
+            </svg>
+            <div class="bigmarker-entertainment-filter-dropdown">
+              <div class="bigmarker-entertainment-drop-title">All Genres</div>
+              <div class="bigmarker-entertainment-drop-list">
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Action</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Dramas</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Musicals</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Animation</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Horror</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Romance</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Comedy</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">International</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Sci-Fi</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Documentary</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Kids & Family</label>
+                </div>
+                <div class="bigmarker-entertainment-drop-filter-item">
+                  <input class="bigmarker-entertainment-checkbox" type="checkbox">
+                  <label class="bigmarker-entertainment-label">Thriller</label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div style="display:none;" class="bigmarker-entertainment-filter-item">
+            <span>Duration</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none">
+              <path d="M1 1L5 5L9 1" stroke="white" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div style="display:none;" class="bigmarker-entertainment-filter-item">
+            <span>Language</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none">
+              <path d="M1 1L5 5L9 1" stroke="white" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <button class="bigmarker-entertainment-clear-filter js-clear-filter">
+            Clear Filters
+          </button>
+        </div>
+        <button class="bigmarker-entertainment-filter-close js-close-filter">
+          <div class="bigmarker-entertainment-filter-close-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <path d="M1 11L11 1M1 1L11 11" stroke="#FEFEFC" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="bigmarker-entertainment-page js-default-page">
+  <div class="bigmarker-entertainment-swiper">
+    <div class="swiper">
+      <div class="bigmarker-channel-swiper-mask left"></div>
+      <div class="bigmarker-channel-swiper-mask right"></div>
+      <div class="swiper-wrapper" >
+        <div class="swiper-slide">
+          <div class="bigmarker-entertainment-swiper-item skeleton">
+            <img style="opacity: 0;" src="https://d17q90nwq402rh.cloudfront.net/template_image/842d02fae5289f8d9738f32c3779e5d96ec3ba51/original/1756090769-ce97e2faf422d4c0.png?1756090769" alt="">
+          </div>
+        </div>
+        <div class="swiper-slide skeleton">
+          <div class="bigmarker-entertainment-swiper-item">
+            <img style="opacity: 0;" src="https://d17q90nwq402rh.cloudfront.net/template_image/367c72e9d3fa8fb1f610ff5f7b2db1e9eedcedea/original/1756090769-52ba5957fe5bfba6.png?1756090769" alt="">
+          </div>
+        </div>
+        <div class="swiper-slide skeleton">
+          <div class="bigmarker-entertainment-swiper-item">
+            <img style="opacity: 0;" src="https://d17q90nwq402rh.cloudfront.net/template_image/83d14a87516eede69c882dcd0e1405eb99c66ab4/original/1756090860-14ee7dfe03faea56.png?1756090860" alt="">
+          </div>
+        </div>
+        <div class="swiper-slide skeleton">
+          <div class="bigmarker-entertainment-swiper-item">
+            <img style="opacity: 0;" src="https://d17q90nwq402rh.cloudfront.net/template_image/83d14a87516eede69c882dcd0e1405eb99c66ab4/original/1756090860-14ee7dfe03faea56.png?1756090860" alt="">
+          </div>
+        </div>
+      </div>
+      <!-- Add Pagination -->
+    </div>
+
+    <div class="swiper-pagination"></div>
+  </div>
+  <div class="bigmarker-film-channel-container">
+    <div class="bigmarker-film-channel-item js-viewing-history hide">
+      <h3 class="bigmarker-film-channel-title film-row-padding">CONTINUE WATCHING</h3>
+      <div class="bigmarker-film-list-container">
+        <div class="bigmarker-channel-film-list-button js-film-prev" style="display: none;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list-button js-film-next">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list">
+          <div class="bigmarker-film-item">
+            <div class="bigmarker-film-img">
+              <div class="bigmarker-film-history-mask">
+                <div class="bigmarker-viewing-history-total">
+                  <div class="bigmarker-viewing-history-left" style="width: 52%;"></div>
+                </div>
+                <div class="bigmarker-movie-left-time">
+                  <span>01 hr</span>
+                  <span>02 min</span>
+                  <span>Left</span>
+                </div>
+              </div>
+              <img src="https://d17q90nwq402rh.cloudfront.net/template_image/1f9bcd9ccc34093e6e3cb4fb965f6d877b0099da/original/1756099650-52c99ecb32665b93.png?1756099650" alt="">
+            </div>
+            <div class="bigmarker-film-info">
+              <div class="bigmarker-film-name">Movie Name</div>
+              <div class="bigmarker-film-year">Year</div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item">
+            <div class="bigmarker-film-img">
+              <img src="https://d17q90nwq402rh.cloudfront.net/template_image/e762329bb17bea62afc8392fec7f2594eabfd3ee/original/1756099651-0b971adf2f30dfc2.png?1756099651" alt="">
+            </div>
+            <div class="bigmarker-film-info">
+              <div class="bigmarker-film-name">Movie Name</div>
+              <div class="bigmarker-film-year">Year</div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item">
+            <div class="bigmarker-film-img">
+              <img src="https://d17q90nwq402rh.cloudfront.net/template_image/e511d3e550cd21fe510a1a2192902344bf4c4fbc/original/1756099649-9c52792f982aa879.png?1756099649" alt="">
+            </div>
+            <div class="bigmarker-film-info">
+              <div class="bigmarker-film-name">Movie Name</div>
+              <div class="bigmarker-film-year">Year</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="bigmarker-film-channel-item">
+      <div class="bigmarker-film-channel-title film-row-padding">
+        <div class="skeleton text-line" style="width: 38%; max-width: 468px;"></div>
+      </div>
+      <div class="bigmarker-film-list-container">
+        <div class="bigmarker-channel-film-list-button js-film-prev" style="display: none;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list-button js-film-next">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list">
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bigmarker-film-channel-item">
+      <div class="bigmarker-film-channel-title film-row-padding">
+        <div class="skeleton text-line" style="width: 38%; max-width: 468px;"></div>
+      </div>
+      <div class="bigmarker-film-list-container">
+        <div class="bigmarker-channel-film-list-button js-film-prev" style="display: none;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list-button js-film-next">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list">
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bigmarker-film-channel-item">
+      <div class="bigmarker-film-channel-title film-row-padding">
+        <div class="skeleton text-line" style="width: 38%; max-width: 468px;"></div>
+      </div>
+      <div class="bigmarker-film-list-container">
+        <div class="bigmarker-channel-film-list-button js-film-prev" style="display: none;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list-button js-film-next">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list">
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bigmarker-film-channel-item">
+      <div class="bigmarker-film-channel-title film-row-padding">
+        <div class="skeleton text-line" style="width: 38%; max-width: 468px;"></div>
+      </div>
+      <div class="bigmarker-film-list-container">
+        <div class="bigmarker-channel-film-list-button js-film-prev" style="display: none;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list-button js-film-next">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list">
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item" style="gap: 16px;">
+            <div class="bigmarker-film-img">
+              <div class="skeleton" style="width: 100%; aspect-ratio: 91 / 135;"></div>
+            </div>
+            <div class="bigmarker-film-info" style="align-items: flex-start;">
+              <div class="skeleton text-line" style="width: 159px;"></div>
+              <div class="skeleton text-line" style="width: 97px"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div style="display: none;" class="bigmarker-film-channel-item">
+      <h3 class="bigmarker-film-channel-title film-row-padding">Top 10</h3>
+      <div class="bigmarker-film-list-container">
+        <div class="bigmarker-channel-film-list-button js-film-prev" style="display: none;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list-button js-film-next">
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="23" viewBox="0 0 13 23" fill="none">
+            <path d="M1.5 11.5L0.792893 12.2071C0.402369 11.8166 0.402369 11.1834 0.792893 10.7929L1.5 11.5ZM12.2071 20.7929L12.9142 21.5L11.5 22.9142L10.7929 22.2071L11.5 21.5L12.2071 20.7929ZM11.5 1.5L12.2071 2.20711L2.20711 12.2071L1.5 11.5L0.792893 10.7929L10.7929 0.792892L11.5 1.5ZM1.5 11.5L2.20711 10.7929L12.2071 20.7929L11.5 21.5L10.7929 22.2071L0.792893 12.2071L1.5 11.5Z" fill="#FEFEFC"/>
+          </svg>
+        </div>
+        <div class="bigmarker-channel-film-list">
+          <div class="bigmarker-film-item">
+            <div class="bigmarker-film-img">
+              <img src="https://d17q90nwq402rh.cloudfront.net/template_image/fd461b8e1191ab5ee317a3fd57441a12e61fe2cd/original/1756099650-c4a51bba3191e6be.png?1756099650" alt="">
+            </div>
+            <div class="bigmarker-film-info">
+              <div class="bigmarker-film-name">Movie Name</div>
+              <div class="bigmarker-film-year">Year</div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item">
+            <div class="bigmarker-film-img">
+              <img src="https://d17q90nwq402rh.cloudfront.net/template_image/05529434f60c63df36ed7ee30c5b282c30e74d6e/original/1756099651-05dcfc0c09487b29.png?1756099651" alt="">
+            </div>
+            <div class="bigmarker-film-info">
+              <div class="bigmarker-film-name">Movie Name</div>
+              <div class="bigmarker-film-year">Year</div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item">
+            <div class="bigmarker-film-img">
+              <img src="https://d17q90nwq402rh.cloudfront.net/template_image/fd5b89693d19e19ad1609c556f1c21b147b3f8f5/original/1756099648-6894745172c27b86.png?1756099648" alt="">
+            </div>
+            <div class="bigmarker-film-info">
+              <div class="bigmarker-film-name">Movie Name</div>
+              <div class="bigmarker-film-year">Year</div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item">
+            <div class="bigmarker-film-img">
+              <img src="https://d17q90nwq402rh.cloudfront.net/template_image/02017091c777e1e9e271a88621399f36f42a0fcc/original/1756099649-ab961dc58f927cec.png?1756099649" alt="">
+            </div>
+            <div class="bigmarker-film-info">
+              <div class="bigmarker-film-name">Movie Name</div>
+              <div class="bigmarker-film-year">Year</div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item">
+            <div class="bigmarker-film-img">
+              <img src="https://d17q90nwq402rh.cloudfront.net/template_image/d2a37051ce5232bfe91b0ab47fe2ac2e3e526691/original/1756099651-855af0ed6b986abb.png?1756099651" alt="">
+            </div>
+            <div class="bigmarker-film-info">
+              <div class="bigmarker-film-name">Movie Name</div>
+              <div class="bigmarker-film-year">Year</div>
+            </div>
+          </div>
+          <div class="bigmarker-film-item">
+            <div class="bigmarker-film-img">
+              <img src="https://d17q90nwq402rh.cloudfront.net/template_image/60c0098b9ddd4c7e5cda25d46c492adf0df66823/original/1756099650-23059496ff1a1471.png?1756099650" alt="">
+            </div>
+            <div class="bigmarker-film-info">
+              <div class="bigmarker-film-name">Movie Name</div>
+              <div class="bigmarker-film-year">Year</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div style="display: none;" class="bigmarker-entertainment-page js-search-page">
+  <div class="bigmarker-search-result-page">
+    <div class="bigmarker-search-result-item js-result-list-special">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>#</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-0-9">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span style="font-size: 25px;">0-9</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-A">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>A</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-B">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>B</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-C">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>C</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-D">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>D</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-E">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>E</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-F">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>F</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-G">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>G</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-H">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>H</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-I">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>I</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-J">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>J</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-K">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>K</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-L">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>L</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-M">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>M</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-N">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>N</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-O">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>O</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-P">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>P</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-Q">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>Q</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-R">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>R</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-S">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>S</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-T">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>T</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-U">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>U</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-V">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>V</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-W">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>W</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-X">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>X</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-Y">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>Y</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+    <div class="bigmarker-search-result-item js-result-list-Z">
+      <div class="bigmarker-search-result-word">
+        <div class="bigmarker-search-result-word-text"><span>Z</span></div>
+      </div>
+      <div class="bigmarker-search-result-list">
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+{{template_js}}
+</html>

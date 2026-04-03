@@ -1,0 +1,143 @@
+
+Entertainment
+CSS
+Format Code
+Update
+Diff
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+⌄
+⌄
+⌄
+⌄
+⌄
+⌄
+⌄
+⌄
+⌄
+⌄
+⌄
+<style>
+    @font-face {
+        font-family: 'Matter';
+        src: url('https://d5ln38p3754yc.cloudfront.net/template_image/6486574e858d1e9995941fffed3ae2a8a870a911/original/1716953036-0927d16935c96232.woff?1716953036');
+        font-weight: bold;
+        font-style: normal;
+    }
+    @font-face {
+        font-family: 'Matter';
+        src: url('https://d5ln38p3754yc.cloudfront.net/template_image/552fb6814ac0934752626e79c6c36d38d0387596/original/1716953054-c80c316042a8f713.woff?1716953054');
+        font-weight: 600;
+        font-style: normal;
+    }
+
+    @font-face {
+        font-family: 'Matter';
+        src: url('https://d5ln38p3754yc.cloudfront.net/template_image/e15bf2082c12c159189a2d1ad4a4134c51d8b78a/original/1716953067-46a04d3eb0413212.woff?1716953067');
+        font-weight: 900;
+        font-style: normal;
+    }
+
+
+    @font-face {
+        font-family: 'Matter';
+        src: url('https://d5ln38p3754yc.cloudfront.net/template_image/e552fceffff5601db3ec643e6307bcbc6cc0126e/original/1716953084-87351a206092c2b2.woff?1716953084');
+        font-weight: 500;
+        font-style: normal;
+    }
+
+    @font-face {
+        font-family: 'Matter';
+        src: url('https://d5ln38p3754yc.cloudfront.net/template_image/66cbcb5ea39172e07080d3fbfdf976852a479fe4/original/1716953099-7a1bdbe3dbacd997.woff?1716953099');
+        font-weight: 300;
+        font-style: normal;
+    }
+
+    @font-face {
+        font-family: 'Matter';
+        src: url('https://d5ln38p3754yc.cloudfront.net/template_image/aea505bdcb8d7fe85c8d984960b5cc4fd37686db/original/1716953113-40f391fece376327.woff?1716953113');
+        font-weight: normal;
+        font-style: normal;
+    }
+
+
+    :root{
+        --entertainment-header-padding: 32px;
+        --film-section-padding: 64px;
+    }
+    body{
+        background-color: #17191B;
+        height: unset;
+    }
+    span, div, h1, p, a, li, input, label{
+        text-box-trim: trim-both;
+        text-box-edge: cap alphabetic;
+    }
+    button{
+        width: fit-content;
+        background-color: transparent;
+        border: none;
+        outline: none;
+
+AI Experience Builder
+
+Ead-messages-offsite-icon-1
